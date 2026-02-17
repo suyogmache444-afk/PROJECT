@@ -55,5 +55,10 @@ public class AppController {
 		return "success";
 	}
 
+	//added by suyog today
+	public void addition()
+	{
+		System.out.println("Thi is addition method");
+	}
 
 }
