@@ -61,4 +61,10 @@ public class AppController {
 		System.out.println("Thi is addition method");
 	}
 
+	//added by suyog today 1
+	public void subtraction()
+	{
+		System.out.println("This is substraction method");
+	}
+
 }
