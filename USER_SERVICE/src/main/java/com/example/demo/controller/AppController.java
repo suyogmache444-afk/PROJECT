@@ -67,6 +67,8 @@ public class AppController {
 		System.out.println("This is substraction method");
 	}
 	
-	
+	public void multiplication(){
+		System.out.println("This is multiplication method");
+	}
 
 }
